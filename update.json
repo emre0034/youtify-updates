@@ -1,1 +1,6 @@
-{"sha256":"8239f0c028c53e61f3f865c1af3db68f1421b58466dea6b3acdf6c5d88455dbe","builtAt":1797820161906,"asarUrl":"https://raw.githubusercontent.com/emre0034/youtify-updates/main/app.asar"}
+﻿{
+    "asarUrl":  "https://raw.githubusercontent.com/emre0034/youtify-updates/main/app.asar",
+    "sha256":  "cf9558c2627875b7c80b7eae01212f3143b2c7768daaeceb198b9ab2672a7430",
+    "version":  "1.0.4",
+    "builtAt":  "2026-12-21T10:47:40Z"
+}
