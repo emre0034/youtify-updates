@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "sha256": "796ed1a397050d2582cb5f2b09fc0e39447e95ced8a9b6f9f6dfebd66e79f169",
-  "builtAt": 1797991297758,
+  "version": "1.0.7",
+  "sha256": "64f13fc092bbb738a452306b23ec85eebdc66f27b98011becaf0b515125700e0",
+  "builtAt": 1797991611577,
   "asarUrl": "https://raw.githubusercontent.com/emre0034/youtify-updates/main/app.asar",
   "setupUrl": "https://github.com/emre0034/youtify-updates/releases/latest/download/Youtify-Setup.exe"
 }
